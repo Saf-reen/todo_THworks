@@ -88,10 +88,10 @@ const Index = () => {
         <div className="glass-card p-8 md:p-12 text-center animate-fade-in">
           <h2 className="text-3xl font-bold mb-4">Built with Modern Technologies</h2>
           <p className="text-muted-foreground mb-8 max-w-2xl mx-auto">
-            Powered by React, TypeScript, Tailwind CSS, and Lovable Cloud for a seamless full-stack experience
+            Powered by React, TypeScript, Tailwind CSS for a seamless full-stack experience
           </p>
           <div className="flex flex-wrap justify-center gap-4">
-            {["React.js", "TypeScript", "Tailwind CSS", "Lovable Cloud", "PostgreSQL", "JWT Auth"].map((tech, i) => (
+            {["React.js", "TypeScript", "Tailwind CSS", "PostgreSQL", "JWT Auth"].map((tech, i) => (
               <div
                 key={i}
                 className="px-4 py-2 rounded-full bg-primary/10 text-primary border border-primary/20 text-sm font-medium"
